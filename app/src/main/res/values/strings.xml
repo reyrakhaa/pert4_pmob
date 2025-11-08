@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">pert4_pmob</string>
+
+    <string-array name="status_pernikahan">
+        <item>Belum Menikah</item>
+        <item>Menikah</item>
+        <item>Cerai</item>
+    </string-array>
+</resources>
